@@ -1,0 +1,234 @@
+Item Id     Bag/31200   Shop/17590  Item Name
+282         0.32%       0.28%       Goomba
+283         0.64%       0.57%       Spiked Goomba
+284         0.64%       0.57%       Dark Spiked Goomba
+285         0.64%       0.57%       Paragoomba
+286         0.64%       0.57%       Dark Paragoomba
+287         0.64%       0.57%       Gloomba
+288         0.64%       0.57%       Headbonk Goomba
+289         0.64%       0.57%       Dark Headbonk Goomba
+290         0.64%       0.57%       Dark Goomba
+291         0.32%       0.28%       Koopa Troopa
+292         0.64%       0.57%       Koopatrol
+293         0.64%       0.57%       Dark Koopatrol
+294         0.64%       0.57%       Dark Koopa
+295         0.03%       0.06%       Mega Koopa
+296         0.64%       0.57%       Paratroopa
+297         0.64%       0.57%       Dark Paratroopa
+298         0.32%       0.28%       Buzzy Beetle
+299         0.64%       0.57%       Spike Top
+300         0.64%       0.57%       Dark Spike Top
+301         0.64%       0.57%       Parabuzzy
+302         0.64%       0.57%       Spiky Parabuzzy
+303         0.32%       0.28%       Stone Buzzy
+304         0.64%       0.57%       Dark Stone Buzzy
+305         0.64%       0.57%       Spiny
+306         0.64%       0.57%       Dark Spiny
+307         0.64%       0.57%       Lakitu
+308         0.64%       0.57%       Dull Bones
+309         0.64%       0.57%       Dark Dull Bones
+310         0.32%       0.28%       Dry Bones
+311         0.13%       0.45%       Hammer Bro
+312         0.13%       0.45%       Boomerang Bro
+313         0.13%       0.45%       Fire Bro
+314         0.64%       0.57%       Dark Hammer Bro
+315         0.64%       0.57%       Dark Boomerang Bro
+316         0.64%       0.57%       Dark Fire Bro
+317         0.32%       0.57%       Magikoopa
+318         0.64%       0.57%       Dark Magikoopa
+319         0.64%       0.57%       Koopa Striker
+320         0.13%       0.45%       Toopa Striker
+321         0.64%       0.57%       Soopa Striker
+322         0.64%       0.57%       Dark Striker
+323         0.64%       0.57%       Clubba
+324         0.64%       0.57%       Dark Clubba
+325         0.64%       0.57%       Piranha Plant
+326         0.64%       0.57%       Putrid Piranha
+327         0.64%       0.57%       Frost Piranha
+328         0.64%       0.57%       Crazee Dayzee
+329         0.03%       0.06%       Amazy Dayzee
+330         0.06%       0.23%       Dark Dayzee
+331         0.64%       0.57%       Fuzzy
+332         0.64%       0.57%       Pink Fuzzy
+333         0.64%       0.57%       Dark Fuzzy
+334         0.64%       0.57%       Pokey
+335         0.64%       0.57%       Poison Pokey
+336         0.64%       0.57%       Dark Pokey
+337         0.32%       0.28%       Swooper
+338         0.64%       0.57%       Cheep Cheep
+339         0.64%       0.57%       Blooper
+340         0.64%       0.57%       Bittacuda
+341         0.32%       0.28%       Ruff Puff
+342         0.64%       0.57%       Dark Ruff Puff
+343         0.32%       0.28%       Spania
+344         0.64%       0.57%       Dark Spania
+345         0.32%       0.28%       Cursya
+346         0.32%       0.28%       Back Cursya
+347         0.64%       0.57%       Tech Cursya
+348         0.64%       0.57%       Heavy Cursya
+349         0.64%       0.57%       Reversya Cursya
+350         0.64%       0.57%       Dark Cursya
+351         0.64%       0.57%       Dark Tech Cursya
+352         0.64%       0.57%       Dark Heavy Cursya
+353         0.64%       0.57%       Dark Reversya Cursya
+354         0.32%       0.28%       Boo
+355         0.32%       0.28%       Dark Boo
+356         0.64%       0.57%       Dark Dark Boo
+357         0.64%       0.57%       Lava Bubble
+358         0.64%       0.57%       Chain Chomp
+359         0.64%       0.57%       Dark Chomp
+360         0.13%       0.45%       Red Chomp
+361         0.06%       0.11%       The Underchomp
+362         0.64%       0.57%       Bald Cleft
+363         0.32%       0.28%       Moon Cleft
+364         0.64%       0.57%       Dark Cleft
+365         0.32%       0.28%       Shlurp
+366         0.64%       0.57%       Shlorp
+367         0.64%       0.57%       Dark Shlurp
+368         0.06%       0.11%       Thwomp
+369         0.06%       0.11%       Spiny Tromp
+370         0.06%       0.11%       Spiky Tromp
+371         0.64%       0.57%       Bullet Bill
+372         0.64%       0.57%       Bill Blaster
+373         0.64%       0.57%       Squiglet
+374         0.32%       0.28%       Squig
+375         0.64%       0.57%       Squog
+376         0.64%       0.57%       Dark Squiglet
+377         0.64%       0.57%       Squoinker
+378         0.64%       0.57%       Sproing-Oing
+379         0.64%       0.57%       Boing-Oing
+380         0.64%       0.57%       Zoing-Oing
+381         0.64%       0.57%       Dark Sproing-Oing
+382         0.32%       0.28%       Boomboxer
+383         0.64%       0.57%       Beepboxer
+384         0.64%       0.57%       Dark Boomboxer
+385         0.64%       0.57%       Blastboxer
+386         0.64%       0.57%       Jawbus
+387         0.06%       0.11%       Rawbus
+388         0.64%       0.57%       Dark Jawbus
+389         0.64%       0.57%       Gawbus
+390         0.32%       0.28%       Howl
+391         0.06%       0.11%       Growl
+392         0.64%       0.57%       Mister I
+393         0.64%       0.57%       Red I
+394         0.64%       0.57%       Growmeba
+395         0.64%       0.57%       Blomeba
+396         0.64%       0.57%       Chromeba
+397         0.64%       0.57%       Dark Growmeba
+398         0.64%       0.57%       Tileoid G
+399         0.64%       0.57%       Tileoid B
+400         0.64%       0.57%       Tileoid R
+401         0.64%       0.57%       Tileoid Y
+402         0.64%       0.57%       Dark Tileoid
+403         0.64%       0.57%       Meowbomb
+404         0.64%       0.57%       PatrolMeow
+405         0.64%       0.57%       AirMeow
+406         0.64%       0.57%       SurpriseMeow
+407         0.06%       0.11%       BigMeow
+408         0.64%       0.57%       Jellien
+409         0.32%       0.28%       Foton
+410         0.64%       0.57%       Warpid
+411         0.64%       0.57%       Eeligon
+412         0.32%       0.28%       Hooligon
+413         0.64%       0.57%       Dark Eeligon
+414         0.64%       0.57%       Longator
+415         0.64%       0.57%       Longadile
+416         0.64%       0.57%       Dark Longator
+417         0.64%       0.57%       Barribad
+418         0.64%       0.57%       Sobarribad
+419         0.64%       0.57%       Dark Barribad
+420         0.64%       0.57%       Pigarithm
+421         0.64%       0.57%       Hogarithm
+422         0.64%       0.57%       Dark Pigarithm
+423         0.64%       0.57%       Choppa
+424         0.64%       0.57%       Copta
+425         0.64%       0.57%       Dark Choppa
+426         0.06%       0.11%       Muth
+427         0.64%       0.57%       Dark Muth
+428         0.64%       0.57%       Mega Muth
+429         0.32%       0.28%       Floro Sapien
+430         0.06%       0.11%       Floro Cragnien
+431         0.64%       0.57%       Ninjoe
+432         0.64%       0.57%       Ninjohn
+433         0.64%       0.57%       Ninjerry
+434         0.64%       0.57%       Dark Ninjoe
+435         0.06%       0.11%       Underhand
+436         0.32%       0.28%       Skellobit
+437         0.32%       0.28%       Spiky Skellobit
+438         0.64%       0.57%       Dark Skellobit
+439         0.64%       0.57%       Dark Spiky Skellobit
+440         0.32%       0.28%       Skellobomber
+441         0.64%       0.57%       Skellobait
+442         0.64%       0.57%       Spiky Skellobait
+443         0.06%       0.11%       Megabite
+444         0.13%       0.45%       Gigabite
+445         0.13%       0.45%       Dark Megabite
+446         0.64%       0.57%       Red Magiblot
+447         0.64%       0.57%       Blue Magiblot
+448         0.64%       0.57%       Yellow Magiblot
+449         0.64%       0.57%       Dark Magiblot
+450         0.64%       1.14%       Sammer Guy
+451         0.06%       0.11%       Zombie Shroom
+452         0.13%       0.45%       Ghoul Shroom
+453         0.06%       0.11%       O'Chunks
+454         0.06%       0.11%       Dimentio
+455         0.06%       0.11%       Mimi
+456         0.06%       0.11%       Fracktail
+457         0.64%       1.14%       Wracktail
+463         0.06%       0.11%       Big Blooper
+464         0.06%       0.11%       Francis
+465         0.06%       0.11%       King Croacus
+466         0.06%       0.11%       Mr. L
+467         0.06%       0.11%       Brobot
+468         0.06%       0.11%       Brobot L-type
+469         0.06%       0.11%       Bonechill
+470         0.03%       0.06%       Count Bleck
+471         0.03%       0.06%       Nastasia
+472         0.03%       0.06%       Super Dimentio
+473         0.06%       0.11%       Bowser (2)
+474         0.06%       0.11%       Peach (2)
+475         0.06%       0.11%       Peach (3)
+476         0.03%       0.06%       Tippi
+477         0.03%       0.06%       Thoreau
+478         0.03%       0.06%       Boomer
+479         0.03%       0.06%       Slim
+480         0.03%       0.06%       Thudley
+481         0.03%       0.06%       Carrie
+482         0.03%       0.06%       Fleep
+483         0.03%       0.06%       Cudge
+484         0.03%       0.06%       Dottie
+485         0.03%       0.06%       Piccolo
+486         0.03%       0.06%       Barry
+487         0.03%       0.06%       Dashell
+503         0.64%       1.14%       Meowmaid
+504         0.10%       0.17%       SecuriMeow
+505         0.10%       0.17%       Merlon
+506         0.10%       0.17%       Nolrem
+507         0.10%       0.17%       Merluvlee
+508         0.10%       0.17%       Merlee
+509         0.10%       0.17%       Merlumina
+510         0.10%       0.17%       Bestovius
+511         0.10%       0.17%       Watchitt
+512         0.03%       0.06%       Whacka
+513         0.10%       0.17%       Squirps
+514         0.10%       0.17%       Flint Cragley
+515         0.10%       0.17%       Hornfels & Monzo
+516         0.10%       0.17%       King Sammer
+517         0.10%       0.17%       Luvbi
+518         0.10%       0.17%       Jaydes
+519         0.10%       0.17%       Grambi
+520         0.10%       0.17%       The InterNed
+524         0.10%       0.17%       Red & Green
+525         0.64%       0.57%       Atomic Boo
+526         0.64%       1.14%       Small Sammer Guy
+527         0.64%       1.14%       Big Sammer Guy
+528         0.64%       0.57%       Cherbil
+529         0.64%       0.57%       Ice Cherbil
+530         0.64%       0.57%       Poison Cherbil
+531         0.64%       1.14%       Frackle
+532         0.64%       1.14%       Wrackle
+533         0.06%       0.11%       Welderberg
+534         0.06%       0.11%       The InterChet
+535         0.64%       0.57%       Dark Cherbil
+536         0.03%       0.06%       Tiptron
+537         0.64%       1.14%       Toad
